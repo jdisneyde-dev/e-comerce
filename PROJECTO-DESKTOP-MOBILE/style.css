@@ -1,0 +1,803 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    overflow-x: hidden; 
+    box-sizing: border-box;
+
+}
+
+.Seccao-logotipo {
+
+    .Logotipo-moody {
+        height: 33px;
+        top: 34px;
+        font-weight: 800;
+    }
+
+}
+
+
+.nav-link {
+    transition: all 0.3s;
+}
+
+.nav-link:hover {
+    /* background-color: #EAE9E7; */
+    transform: scale(1.15);
+}
+
+.desktop-top-rating {
+    transition: all 0.3s;
+}
+
+.desktop-top-rating:hover {
+    transform: scale(1.15);
+}
+
+
+.seccao-humburguer {
+    /* width: 100%; 
+    min-width: 346px; 
+    min-width: 19px; */
+}
+
+.menu-humburguer {
+
+    button {
+        border: none;
+        border-style: none;
+    }
+}
+
+.Nav-header {
+    div {
+        display: flex;
+    }
+}
+
+.icecrem-mobile {
+    width: 100%;
+    max-width: 19.9px;
+    max-height: 16.5px;
+}
+
+.navegation-menu {
+    width: 100%;
+    max-width: 13.21px;
+    max-height: 15.87px;
+}
+
+.Ceccao-menu {
+
+    .moody-nav {
+        margin-top: 20px;
+
+        .menu-gavegacao {
+            gap: 17px;
+        }
+
+    }
+
+
+
+    .Tborda-menu {
+        margin-bottom: 24px;
+        border: solid 1px;
+        border-color: #323334;
+
+    }
+
+    .Lista-menu {
+        height: 19px;
+        top: 124px;
+        text-decoration: none;
+        justify-content: space-around;
+
+        a {
+            text-decoration: none;
+            color: black;
+
+        }
+    }
+
+    .Bborda-menu {
+        margin-top: 24px;
+        border: solid 1px;
+        border-color: #323334;
+    }
+
+    .Compras {
+
+        justify-content: space-around;
+        margin-top: 20px;
+
+        .Car-banner {
+            display: flex;
+            gap: 10px;
+        }
+
+        .Pay {
+            display: flex;
+            gap: 10px;
+            align-items: end;
+        }
+
+        .Suport {
+            display: flex;
+            gap: 10px;
+        }
+
+        a {
+            font-size: 12px;
+            color: #020202;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+    }
+}
+
+.Cadeira-almofada-desktop {
+    background-color: #DBD0CC;
+    height: 26rem;
+    display: flex;
+    box-shadow: 2px 5px 10px #000;
+    border: solid 1px;
+    /* height: 70%; */
+
+
+    .Informacao {
+
+        h2 {
+            font-size: 48px;
+            color: #A86A3D;
+            font-weight: 700;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px;
+            border: solid black 1px;
+            background-color: #DBD0CC;
+            font-weight: 600;
+
+        }
+
+    }
+}
+
+
+.Galeria-desktop {
+    margin-bottom: 80px;
+
+    .Cadeira-container {
+        width: 550px;
+        height: 338px;
+        /* left: 73px; */
+        /* margin-right: 20px; */
+        background-color: #FAFAFA;
+
+        img {
+            width: 310px;
+            height: 330px;
+            top: 863px;
+        }
+
+        .Cadeira-text {
+            margin-top: 50px;
+
+        }
+    }
+
+    .Vaso-contair {
+        width: 550px;
+        height: 338px;
+        /* left: 73px; */
+        background-color: #EAE9E7;
+
+        .Vaso-text {
+            margin-top: 80px;
+        }
+    }
+
+    .Cortina {
+
+        .Cortina-background {
+            background-color: #000000;
+            position: relative;
+
+            .cortina-lambada {
+                opacity: .40;
+
+            }
+        }
+
+        .Cortina-text {
+            position: absolute;
+            max-width: 213px;
+            max-height: 246px;
+            width: 100%;
+            top: 1160px;
+            /* left: 119px; */
+            border-width: 1px;
+
+            color: white;
+
+            h3 {
+                /* height: 9%; */
+                max-width: 90px;
+                max-height: 28px;
+                width: 100%;
+                /* top: 1433px;
+                left: 119px; */
+
+            }
+
+            button {
+                font-weight: 700;
+                padding: 10px;
+                margin-top: 30px;
+                border: solid 1px white;
+                background: none;
+            }
+        }
+    }
+
+    .caixa-coracao {
+        .caixa-aberta {
+            position: relative;
+
+
+        }
+
+        .coracao-canudo {
+            position: absolute;
+            width: 232px;
+            height: 56px;
+            border: solid 1px;
+            top: 1210px;
+            align-items: center;
+            /* left: 777px; */
+            border-radius: 30px;
+            justify-content: center;
+            gap: 20px;
+            background-color: #FFFFFF;
+
+            .gelado-sobreposto {
+                width: 17.64px;
+                height: 13.07px;
+                /* width: 100%; */
+                /* top: 1495.77px;
+                left: 856.04px; */
+
+            }
+
+            .disoria-sobreposto {
+                height: 29.5px;
+                /* top: 1485px;
+                left: 893px; */
+                border-width: 1px;
+
+            }
+
+            .coracao-sobreposto {
+                width: 19.94px;
+                height: 18.69px;
+                /* width: 100%; */
+                /* top: 1490.61px;
+                left: 912.06px; */
+
+            }
+
+        }
+    }
+
+
+    .Pasta-artezanal {
+
+        .Pasta-Backgraund {
+            background-color: #000000;
+            /* background-size: 100%;  */
+
+
+
+
+            .banner-pasta-artezanal {
+                /* width: 306px;
+                height: 566px;
+                top: 1895px;
+                left: 1062px; */
+                position: relative;
+                opacity: .40;
+            }
+        }
+
+        .pasta-artezanal-text {
+            position: absolute;
+            color: white;
+            max-width: 210px;
+            max-height: 249px;
+            top: 1688px;
+            /* left: 1000px;  */
+            width: 100%;
+            border-width: 1px;
+            /* object-fit: cover;  */
+
+            button {
+                font-weight: 700;
+                padding: 10px;
+                margin-top: 30px;
+                border: solid 1px white;
+                background: none;
+            }
+        }
+    }
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #6c757d;
+    color: white;
+    text-align: center;
+    line-height: 30px;
+    font-size: 14px;
+    margin: 0 5px;
+    border: none;
+    opacity: 1;
+}
+
+.seccao-humburguer {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+
+    .navbar-brand {
+        width: 50%;
+        margin-right: 0;
+    }
+
+    .menu-humburguer {
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: center;
+        justify-content: space-between;
+        width: 50%;
+    }
+}
+
+
+
+.primeiro-carouseel {
+    background-color: #cfc1bc;
+}
+
+#mainCarousel {
+    width: 740px;
+    height: 290.8px;
+}
+
+.primeiro-carouseel .rounded-circle {
+    width: 12px;
+    height: 12px;
+}
+
+#mainCarousel {
+    width: 100%;
+    overflow: hidden;
+}
+
+.carousel-inner {
+    position: relative;
+
+}
+
+
+/* Estilos base para o carousel Hero */
+.deals-mobile {
+    position: relative;
+    top: 3px;
+    width: 100%;
+    padding: 0 15px;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    /* Só esconde overflow horizontal */
+
+}
+
+/* Layout flex que mantém 2 colunas sem sobreposição */
+.hootdeals {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    /* Distribui espaço entre colunas */
+    gap: 20px;
+    min-width: 0;
+}
+
+/* Coluna da imagem com tamanho controlado */
+.bigchair-carroussel {
+    flex: 0 0 40%;
+    /* Não cresce, não encolhe, base de 40% */
+    max-width: 50%;
+    /* Limite máximo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+/* Imagem responsiva com limites */
+.img-carroussel {
+    min-width: 199px;
+    min-height: 149px;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+}
+
+/* Coluna de texto com tamanho controlado */
+.colun-text {
+    flex: 0 0 50%;
+    /* Não cresce, não encolhe, base de 50% */
+    max-width: 55%;
+    /* Limite máximo */
+    padding: 15px !important;
+    box-sizing: border-box;
+    overflow: hidden;
+    /* Previne overflow do texto */
+}
+
+/* Estilos para o conteúdo de texto */
+.text-content {
+    min-width: 150px;
+    max-width: 100%;
+}
+
+.hot-deals {
+    font-size: clamp(0.6rem, 2vw, 1rem);
+    font-weight: bold;
+    margin-bottom: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.furniture {
+    font-size: clamp(0.8rem, 3vw, 1.8rem);
+    /* Reduzido o máximo */
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    color: #A86A3D;
+}
+
+button {
+    background-color: #cfc1bc;
+    color: #000;
+    /* padding: 8px 16px; */
+    font-size: clamp(0.6rem, 2vw, 0.9rem);
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+/* Media Queries para ajustes específicos */
+@media (max-width: 576px) {
+    .d-flex {
+        gap: 10px;
+    }
+
+    .bigchair-carroussel {
+        flex-basis: 45%;
+        padding: 5px;
+    }
+
+    .p-4.p-lg-5 {
+        flex-basis: 50%;
+        padding: 10px !important;
+    }
+
+    .img-carroussel {
+        max-height: 180px;
+        min-width: 150px;
+        min-height: 112px;
+    }
+
+    .furniture {
+        font-size: clamp(0.7rem, 3vw, 1.2rem);
+    }
+}
+
+@media (min-width: 1200px) {
+    .img-carroussel {
+        max-height: 350px;
+    }
+}
+
+
+#primeirocarousel {
+    background-color: #cfc1bc;
+}
+
+.card-title-carousel {
+    width: 412px;
+}
+
+.Mobile-carousel-multiplo {
+
+    .carousel-indicators .active {
+        background-color: #C4C4C4;
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 30%;
+    }
+
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        background-size: 100% 100%;
+
+    }
+}
+
+.slide-oriziontal-mobile {
+    display: flex;
+    width: 412px;
+    Height: 260px;
+}
+
+.about-carousel-mobile {
+    position: relative;
+    max-width: 188px;
+    max-height: 259px;
+    width: 100%;
+    /* top: 465px;
+    left: 26px; */
+
+}
+
+.sobreposto-color {
+    background-color: #B7B79A99;
+    position: absolute;
+    top: 216px;
+    width: 188px;
+    height: 71px;
+
+
+
+
+}
+
+
+.Top-rating {
+    font-weight: 500;
+    margin-top: 90px;
+    margin-left: 30px;
+}
+
+.cadeira-almofada-mobile {
+    background-color: #FAFAFA;
+    width: 100%;
+    /* width: 636px;  */
+    height: 204px;
+
+    .cadeira-mobile {
+        max-height: 204px;
+        max-width: 203px;
+        width: 100%;
+        height: 100%;
+
+    }
+
+    button {
+        width: 124px;
+        height: 48.2px;
+        border-width: 1px;
+        background-color: #FAFAFA;
+        border: solid 1px;
+
+    }
+}
+
+
+.conteudo-quarto-mobile {
+    background-size: 100%;
+    position: relative;
+
+    .banner-mobile-quarto {
+        /* min-width: 577.6px; */
+        height: 204px;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .fundo-transparente {
+        position: absolute;
+        width: 192px;
+        height: 139px;
+        top: 28px;
+        opacity: .8;
+        text-align: center;
+        left: 38px;
+
+        .banner-title {
+            height: 70px;
+        }
+
+
+        button {
+            width: 118px;
+            height: 40;
+            top: 1153px;
+            left: 72px;
+            border-width: 1px;
+            background-color: rgb(255, 255, 255);
+
+        }
+    }
+
+}
+
+.Bedroom {
+
+    .banner-bedroom {
+        width: 100%;
+        height: auto;
+        /* background-size: 100%; */
+        position: relative;
+        /* object-fit: cover; */
+    }
+
+    .Bedroom-sobreposto {
+        background-color: #FAFAFA;
+        opacity: 0.80;
+        width: 505px;
+        height: 338px;
+        /* width: 100%; */
+        position: absolute;
+        /* top: 2674px; */
+        left: 137px;
+
+        .bedsheet-sobreposto {
+            margin-left: 80px;
+
+            .Color-of-Pay {
+                color: #7c3e12;
+                font-weight: bold;
+                font-size: 20px;
+                gap: 20px;
+            }
+
+            button {
+                font-weight: 700;
+                padding: 10px;
+                background-color: #FAFAFA;
+                background: none;
+            }
+        }
+    }
+
+}
+
+.slide-vertical-mobile {
+
+    .carousel-page {
+        display: none;
+    }
+
+    .carousel-page:target {
+        display: block;
+    }
+
+    /* Exibir página 1 por padrão */
+    body:not(:target) #page1 {
+        display: block;
+    }
+
+    .nav-buttons {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .nav-buttons a {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    .img-fluid {
+        max-width: 126px;
+        max-height: 158px;
+        width: 100%;
+        /* top: 1364px;
+        left: 16px; */
+
+    }
+}
+
+.Nav-button {
+    button {
+        width: 50%;
+    }
+
+}
+
+.seccao-email {
+    align-items: center;
+
+    .Div-email {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 4rem;
+
+        input {
+            width: ;
+        }
+    }
+}
+
+.seccao-email-desktop {
+
+    .desktop-email {
+        margin-bottom: 4rem;
+
+        input {
+            width: 25rem;
+        }
+    }
+}
+
+.Footer-desktop {
+    background-color: #323334;
+
+    .Footer-word {
+        color: #FFFFFF80;
+    }
+}
+
+.Footer-mobile {
+    padding-bottom: 60px;
+    background-color: rgb(39, 36, 36);
+
+    .Link-shopping {
+        a {
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+        }
+
+    }
+
+    .Link-rede-social {
+        gap: 12%;
+    }
+}
+
+.Urban-footer {
+    .Rodape {
+        color: #FFFFFF80;
+
+    }
+}
